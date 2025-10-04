@@ -1,0 +1,4 @@
+id,error
+2,Missing email
+3,Invalid age: -5
+4,Invalid salary: not_a_number
